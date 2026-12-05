@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T16:24:04.323614+00:00",
+  "updated_at_utc": "2026-12-05T03:00:14.525719+00:00",
   "markets": {
     "cn": {
       "market_id": "cn",
@@ -265,22 +265,67 @@
       "market_id": "us",
       "market_name": "美股市场 (US)",
       "currency": "$",
-      "as_of_date": "2026-12-03",
-      "trading_days_total": 2243,
+      "as_of_date": "2026-12-04",
+      "trading_days_total": 2244,
       "default_cash": 10000,
       "lot_size": 1,
       "etfs": [
         {
+          "code": "IWM",
+          "name": "罗素2000 ETF",
+          "role": "美股小盘",
+          "close": 275.8,
+          "ret_1d_pct": -0.33,
+          "ret_5d_pct": 0.73,
+          "ret_20d_pct": 1.78,
+          "ret_60d_pct": -3.89,
+          "vol_20d_pct": 25.32,
+          "above_ma20": true,
+          "is_safe": false,
+          "lot": 1,
+          "signal_tag": "动量Top2入选"
+        },
+        {
+          "code": "QQQ",
+          "name": "纳斯达克100 ETF",
+          "role": "美股科技",
+          "close": 654.41,
+          "ret_1d_pct": -2.64,
+          "ret_5d_pct": 0.53,
+          "ret_20d_pct": 1.14,
+          "ret_60d_pct": -7.56,
+          "vol_20d_pct": 41.94,
+          "above_ma20": false,
+          "is_safe": false,
+          "lot": 1,
+          "signal_tag": "动量Top2入选"
+        },
+        {
           "code": "SCHD",
           "name": "美股红利 ETF",
           "role": "高股息防御",
-          "close": 35.59,
-          "ret_1d_pct": -0.03,
-          "ret_5d_pct": 0.85,
-          "ret_20d_pct": -1.71,
-          "ret_60d_pct": 5.23,
-          "vol_20d_pct": 17.32,
+          "close": 35.71,
+          "ret_1d_pct": 0.34,
+          "ret_5d_pct": 0.11,
+          "ret_20d_pct": 0.82,
+          "ret_60d_pct": 5.9,
+          "vol_20d_pct": 15.58,
           "above_ma20": true,
+          "is_safe": false,
+          "lot": 1,
+          "signal_tag": "趋势偏强"
+        },
+        {
+          "code": "SPY",
+          "name": "标普500 ETF",
+          "role": "美股大盘",
+          "close": 728.08,
+          "ret_1d_pct": -1.5,
+          "ret_5d_pct": -0.03,
+          "ret_20d_pct": -0.67,
+          "ret_60d_pct": -3.69,
+          "vol_20d_pct": 27.07,
+          "above_ma20": false,
           "is_safe": false,
           "lot": 1,
           "signal_tag": "中性震荡"
@@ -289,58 +334,13 @@
           "code": "TLT",
           "name": "20年期美债 ETF",
           "role": "长久期国债",
-          "close": 79.87,
-          "ret_1d_pct": 0.09,
-          "ret_5d_pct": -2.88,
-          "ret_20d_pct": -2.31,
-          "ret_60d_pct": -1.47,
-          "vol_20d_pct": 12.82,
+          "close": 80.51,
+          "ret_1d_pct": 0.8,
+          "ret_5d_pct": -0.94,
+          "ret_20d_pct": -1.73,
+          "ret_60d_pct": 0.49,
+          "vol_20d_pct": 13.17,
           "above_ma20": false,
-          "is_safe": false,
-          "lot": 1,
-          "signal_tag": "中性震荡"
-        },
-        {
-          "code": "IWM",
-          "name": "罗素2000 ETF",
-          "role": "美股小盘",
-          "close": 276.71,
-          "ret_1d_pct": -0.09,
-          "ret_5d_pct": 2.92,
-          "ret_20d_pct": -2.57,
-          "ret_60d_pct": -4.54,
-          "vol_20d_pct": 30.08,
-          "above_ma20": true,
-          "is_safe": false,
-          "lot": 1,
-          "signal_tag": "中性震荡"
-        },
-        {
-          "code": "QQQ",
-          "name": "纳斯达克100 ETF",
-          "role": "美股科技",
-          "close": 672.16,
-          "ret_1d_pct": 0.89,
-          "ret_5d_pct": 6.03,
-          "ret_20d_pct": -2.86,
-          "ret_60d_pct": -6.07,
-          "vol_20d_pct": 46.92,
-          "above_ma20": true,
-          "is_safe": false,
-          "lot": 1,
-          "signal_tag": "中性震荡"
-        },
-        {
-          "code": "SPY",
-          "name": "标普500 ETF",
-          "role": "美股大盘",
-          "close": 739.18,
-          "ret_1d_pct": 0.04,
-          "ret_5d_pct": 3.14,
-          "ret_20d_pct": -3.6,
-          "ret_60d_pct": -2.8,
-          "vol_20d_pct": 30.71,
-          "above_ma20": true,
           "is_safe": false,
           "lot": 1,
           "signal_tag": "中性震荡"
@@ -349,13 +349,13 @@
           "code": "GLD",
           "name": "SPDR 黄金 ETF",
           "role": "大宗避险",
-          "close": 342.82,
-          "ret_1d_pct": 2.21,
-          "ret_5d_pct": 4.69,
-          "ret_20d_pct": -7.97,
-          "ret_60d_pct": -15.01,
-          "vol_20d_pct": 30.34,
-          "above_ma20": false,
+          "close": 346.91,
+          "ret_1d_pct": 1.19,
+          "ret_5d_pct": 3.74,
+          "ret_20d_pct": -7.61,
+          "ret_60d_pct": -12.48,
+          "vol_20d_pct": 30.56,
+          "above_ma20": true,
           "is_safe": false,
           "lot": 1,
           "signal_tag": "弱势观察"
@@ -364,40 +364,48 @@
           "code": "SHY",
           "name": "1-3年美债 ETF",
           "role": "短债泊车位",
-          "close": 81.1,
-          "ret_1d_pct": -0.01,
-          "ret_5d_pct": -0.66,
-          "ret_20d_pct": -0.49,
-          "ret_60d_pct": -0.04,
-          "vol_20d_pct": 2.65,
+          "close": 81.24,
+          "ret_1d_pct": 0.17,
+          "ret_5d_pct": -0.47,
+          "ret_20d_pct": -0.53,
+          "ret_60d_pct": 0.39,
+          "vol_20d_pct": 2.61,
           "above_ma20": false,
           "is_safe": true,
           "lot": 1,
-          "signal_tag": "避险入选"
+          "signal_tag": "中性震荡"
         }
       ],
       "momentum_signal": {
         "rule": "20日动量 Top2 + 负动量切入避险资产",
         "top2_candidates": [
           {
-            "code": "SCHD",
-            "name": "美股红利 ETF",
-            "ret_20d_pct": -1.71
+            "code": "IWM",
+            "name": "罗素2000 ETF",
+            "ret_20d_pct": 1.78
           },
           {
-            "code": "TLT",
-            "name": "20年期美债 ETF",
-            "ret_20d_pct": -2.31
+            "code": "QQQ",
+            "name": "纳斯达克100 ETF",
+            "ret_20d_pct": 1.14
           }
         ],
         "target_plan": [
           {
-            "code": "SHY",
-            "name": "1-3年美债 ETF",
-            "weight_pct": 100.0,
-            "ref_price": 81.1,
-            "qty": 123,
-            "est_amount": 9975.3
+            "code": "IWM",
+            "name": "罗素2000 ETF",
+            "weight_pct": 50.0,
+            "ref_price": 275.8,
+            "qty": 18,
+            "est_amount": 4964.4
+          },
+          {
+            "code": "QQQ",
+            "name": "纳斯达克100 ETF",
+            "weight_pct": 50.0,
+            "ref_price": 654.41,
+            "qty": 7,
+            "est_amount": 4580.9
           }
         ]
       }
@@ -406,11 +414,11 @@
   "ai_brief": {
     "source": "llm",
     "model": "deepseek-flash",
-    "generated_at_utc": "2026-12-04T16:24:04.323564+00:00",
+    "generated_at_utc": "2026-12-05T03:00:14.525669+00:00",
     "sentiment_score": -1,
-    "regime": "防御避险",
-    "headline": "短期反弹未改中期弱势，配置偏防御",
-    "summary": "A股5日反弹但20日仍负，港股普跌，美股短修复而中期偏弱，黄金反弹仍处弱势；目标组合以红利、国债、货币及短债防御。",
+    "regime": "高波动防御",
+    "headline": "A股超跌反弹但波动极高，港股美股科技走弱，组合偏防御",
+    "summary": "A股5日强反弹但20日仍负、波动率极高；港股全线走弱，恒生科技20日跌15.4%；美股纳指单日跌2.6%，红利与黄金相对抗跌；三地目标组合均偏向防御。",
     "key_metrics": [
       {
         "label": "正动量广度",
@@ -432,43 +440,42 @@
     "market_sections": [
       {
         "market": "A股市场 (CN)",
-        "status": "结构反弹",
+        "status": "超跌反弹",
         "points": [
-          "中证500近5日+12.75%、创业板+11.82%，但20日分别-2.14%、-4.06%，短线反弹未改中期弱势",
-          "沪深300近5日+4.29%且站上MA20；红利ETF日跌0.35%、20日+0.93%但未站上MA20，防御属性仍在",
-          "黄金ETF日涨2.05%，但20日-10.94%且低于MA20，仅作弱势观察"
+          "中证500 5日+12.75%、创业板5日+11.82%，但20日分别为-2.14%、-4.06%，波动率41.6%、56.9%，属高波动超跌反弹",
+          "沪深300 -0.53%、红利ETF -0.35%，两者短期反弹力度弱于中小盘，5日+4.29%但20日仍-1.57%",
+          "黄金ETF单日+2.05%却20日-10.94%，反弹未修复中期趋势；国债ETF +0.01%避险入选，目标组合为红利50%+国债50%"
         ]
       },
       {
         "market": "港股市场 (HK)",
-        "status": "弱势避险",
+        "status": "全线走弱",
         "points": [
-          "恒生科技日-1.97%、5日-5.22%、20日-15.42%，跌幅居前",
-          "盈富基金日-1.23%、20日-8.86%；高股息日-1.17%，均低于MA20",
-          "目标计划100%南方港元货币，避险信号明确"
+          "恒生科技-1.97%、20日-15.42%，盈富基金-1.23%、20日-8.86%，全部位于MA20下方",
+          "高股息-1.17%、价值黄金-0.75%，避险品种同步回落；目标组合100%配置港元货币ETF，为纯防御姿态"
         ]
       },
       {
         "market": "美股市场 (US)",
-        "status": "短线修复",
+        "status": "科技回调",
         "points": [
-          "纳指100日+0.89%、5日+6.03%，标普500 5日+3.14%，均站上MA20但20日仍负",
-          "黄金ETF日+2.21%、5日+4.69%，但20日-7.97%且低于MA20，反弹非趋势确认",
-          "目标计划100%短债SHY，风险偏好偏防守"
+          "纳指100 -2.64%、标普500 -1.50%，QQQ跌破MA20；罗素2000 -0.33%相对抗跌",
+          "红利SCHD +0.34%、黄金GLD +1.19%、长债TLT +0.80%，防御与价值类资产占优",
+          "目标组合罗素2000与QQQ各50%，但QQQ的动量信号与MA20趋势背离，需降低执行权重"
         ]
       }
     ],
     "risk_alerts": [
-      "【中期趋势】A股主要宽基20日收益仍为负，5日反弹存在回吐风险",
-      "【高波动】创业板ETF 20日波动率56.88%、中证500ETF 41.58%，仓位需控制",
-      "【港股弱势】恒生科技20日-15.42%，趋势未修复前不宜逆势加仓",
-      "【黄金观察】黄金ETF日涨2.05%但20日-10.94%、低于MA20，反弹持续性待验证"
+      "【高波动】创业板20日波动率56.9%、中证500 41.6%，短期急涨易反复，回撤风险高",
+      "【趋势下行】恒生科技20日-15.4%、盈富-8.9%，均处MA20下方，尚无企稳信号",
+      "【追高风险】黄金单日+2.05%但20日-10.94%，中期趋势未修复，不宜追涨",
+      "【信号背离】QQQ入选动量Top2却跌破MA20且单日-2.6%，量价与动量冲突"
     ],
     "action_notes": [
-      "按目标计划执行，红利与国债各50%体现防御优先，不因单日反弹追高",
-      "对高波动宽基采用分批与止损纪律，避免把5日反弹当趋势反转",
-      "港股与黄金暂以观察为主，等待站上MA20或动量修复再评估",
-      "关注组合波动与相关性，货币/短债作为流动性缓冲"
+      "以20日趋势和MA20为准绳，不因5日反弹追高，建仓分批、单笔不超计划仓位三分之一",
+      "保留红利、国债、货币ETF等防御底仓，先控回撤再谈收益，避免满仓单一风格",
+      "对信号冲突标的（如QQQ）先观察或减半权重，待站回MA20后再评估",
+      "每日复核波动率变化，若20日波动率继续抬升则同步下调总仓位"
     ]
   }
 }
