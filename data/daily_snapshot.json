@@ -1,151 +1,151 @@
 {
-  "updated_at_utc": "2026-12-22T15:17:57.554619+00:00",
+  "updated_at_utc": "2026-12-23T01:35:09.744554+00:00",
   "markets": {
     "cn": {
       "market_id": "cn",
       "market_name": "A股市场 (CN)",
       "currency": "¥",
-      "as_of_date": "2026-12-22",
-      "trading_days_total": 2174,
+      "as_of_date": "2026-12-18",
+      "trading_days_total": 2173,
       "default_cash": 80000,
       "lot_size": 100,
       "etfs": [
         {
-          "code": "513100",
-          "name": "纳指ETF",
-          "role": "美股跨境",
-          "close": 2.21,
-          "ret_1d_pct": 4.84,
-          "ret_5d_pct": 5.64,
-          "ret_20d_pct": 7.8,
-          "ret_60d_pct": -2.6,
-          "vol_20d_pct": 31.56,
-          "above_ma20": true,
-          "is_safe": false,
-          "lot": 100,
-          "signal_tag": "动量Top2入选"
-        },
-        {
           "code": "510500",
           "name": "中证500ETF",
           "role": "A股中盘",
-          "close": 6.524,
-          "ret_1d_pct": 0.08,
-          "ret_5d_pct": -0.62,
-          "ret_20d_pct": 5.91,
-          "ret_60d_pct": -16.68,
-          "vol_20d_pct": 38.66,
+          "close": 6.5185,
+          "ret_1d_pct": -1.01,
+          "ret_5d_pct": -0.22,
+          "ret_20d_pct": 7.69,
+          "ret_60d_pct": -15.13,
+          "vol_20d_pct": 38.97,
           "above_ma20": true,
           "is_safe": false,
           "lot": 100,
           "signal_tag": "动量Top2入选"
         },
         {
-          "code": "510880",
-          "name": "红利ETF",
-          "role": "高股息防御",
-          "close": 3.45,
-          "ret_1d_pct": 0.03,
-          "ret_5d_pct": -0.14,
-          "ret_20d_pct": 1.65,
-          "ret_60d_pct": 3.32,
-          "vol_20d_pct": 9.39,
+          "code": "159915",
+          "name": "创业板ETF",
+          "role": "成长弹性",
+          "close": 2.3549,
+          "ret_1d_pct": -1.18,
+          "ret_5d_pct": 0.72,
+          "ret_20d_pct": 5.6,
+          "ret_60d_pct": -29.05,
+          "vol_20d_pct": 51.31,
+          "above_ma20": false,
+          "is_safe": false,
+          "lot": 100,
+          "signal_tag": "动量Top2入选"
+        },
+        {
+          "code": "518880",
+          "name": "黄金ETF",
+          "role": "避险抗通胀",
+          "close": 7.5286,
+          "ret_1d_pct": -0.38,
+          "ret_5d_pct": 0.74,
+          "ret_20d_pct": 3.39,
+          "ret_60d_pct": -14.99,
+          "vol_20d_pct": 24.48,
           "above_ma20": true,
           "is_safe": false,
           "lot": 100,
           "signal_tag": "趋势偏强"
         },
         {
+          "code": "513100",
+          "name": "纳指ETF",
+          "role": "美股跨境",
+          "close": 2.108,
+          "ret_1d_pct": 0.0,
+          "ret_5d_pct": 2.58,
+          "ret_20d_pct": 1.64,
+          "ret_60d_pct": -5.05,
+          "vol_20d_pct": 27.48,
+          "above_ma20": false,
+          "is_safe": false,
+          "lot": 100,
+          "signal_tag": "中性震荡"
+        },
+        {
           "code": "510300",
           "name": "沪深300ETF",
           "role": "A股大盘",
-          "close": 4.032,
-          "ret_1d_pct": -0.92,
-          "ret_5d_pct": -0.93,
-          "ret_20d_pct": 0.22,
-          "ret_60d_pct": -12.0,
-          "vol_20d_pct": 20.57,
+          "close": 4.0694,
+          "ret_1d_pct": 0.01,
+          "ret_5d_pct": 0.06,
+          "ret_20d_pct": 1.28,
+          "ret_60d_pct": -10.21,
+          "vol_20d_pct": 20.29,
           "above_ma20": false,
           "is_safe": false,
           "lot": 100,
           "signal_tag": "中性震荡"
         },
         {
-          "code": "159915",
-          "name": "创业板ETF",
-          "role": "成长弹性",
-          "close": 2.3,
-          "ret_1d_pct": -2.33,
-          "ret_5d_pct": -1.71,
-          "ret_20d_pct": 0.22,
-          "ret_60d_pct": -32.17,
-          "vol_20d_pct": 51.18,
-          "above_ma20": false,
+          "code": "510880",
+          "name": "红利ETF",
+          "role": "高股息防御",
+          "close": 3.4488,
+          "ret_1d_pct": 0.55,
+          "ret_5d_pct": 1.08,
+          "ret_20d_pct": 0.58,
+          "ret_60d_pct": 3.04,
+          "vol_20d_pct": 10.13,
+          "above_ma20": true,
           "is_safe": false,
           "lot": 100,
-          "signal_tag": "中性震荡"
-        },
-        {
-          "code": "518880",
-          "name": "黄金ETF",
-          "role": "避险抗通胀",
-          "close": 7.38,
-          "ret_1d_pct": -1.97,
-          "ret_5d_pct": -2.56,
-          "ret_20d_pct": -0.22,
-          "ret_60d_pct": -18.08,
-          "vol_20d_pct": 25.01,
-          "above_ma20": false,
-          "is_safe": false,
-          "lot": 100,
-          "signal_tag": "中性震荡"
+          "signal_tag": "趋势偏强"
         },
         {
           "code": "511010",
           "name": "国债ETF",
           "role": "低波压舱石",
-          "close": 140.799,
-          "ret_1d_pct": -0.85,
-          "ret_5d_pct": -0.87,
-          "ret_20d_pct": -0.43,
-          "ret_60d_pct": 0.09,
-          "vol_20d_pct": 3.13,
-          "above_ma20": false,
+          "close": 142.013,
+          "ret_1d_pct": -0.09,
+          "ret_5d_pct": 0.06,
+          "ret_20d_pct": 0.43,
+          "ret_60d_pct": 0.98,
+          "vol_20d_pct": 0.79,
+          "above_ma20": true,
           "is_safe": true,
           "lot": 100,
-          "signal_tag": "中性震荡"
+          "signal_tag": "趋势偏强"
         }
       ],
       "momentum_signal": {
         "rule": "20日动量 Top2 + 负动量切入避险资产",
         "top2_candidates": [
           {
-            "code": "513100",
-            "name": "纳指ETF",
-            "ret_20d_pct": 7.8
-          },
-          {
             "code": "510500",
             "name": "中证500ETF",
-            "ret_20d_pct": 5.91
+            "ret_20d_pct": 7.69
+          },
+          {
+            "code": "159915",
+            "name": "创业板ETF",
+            "ret_20d_pct": 5.6
           }
         ],
         "target_plan": [
           {
-            "code": "513100",
-            "name": "纳指ETF",
-            "weight_pct": 50.0,
-            "ref_price": 2.21,
-            "qty": 18000,
-            "est_amount": 39780.0
-          },
-          {
             "code": "510500",
             "name": "中证500ETF",
             "weight_pct": 50.0,
-            "ref_price": 6.524,
+            "ref_price": 6.5185,
             "qty": 6100,
-            "est_amount": 39796.4
+            "est_amount": 39762.9
+          },
+          {
+            "code": "159915",
+            "name": "创业板ETF",
+            "weight_pct": 50.0,
+            "ref_price": 2.3549,
+            "qty": 16900,
+            "est_amount": 39797.8
           }
         ]
       }
@@ -422,69 +422,65 @@
   "ai_brief": {
     "source": "llm",
     "model": "deepseek-flash",
-    "generated_at_utc": "2026-12-22T15:17:57.554533+00:00",
-    "sentiment_score": 0,
-    "regime": "外强内弱",
-    "headline": "外强内弱：美股科技领涨，A股成长回调，黄金债市同步走弱",
-    "summary": "美股QQQ/SPY动量领先，纳指ETF跳涨4.84%；A股创业板-2.33%、沪深300跌破20日线，强度集中于中证500与低波红利；黄金、国债ETF普遍回撤，港股红利占优。",
+    "generated_at_utc": "2026-12-23T01:35:09.744501+00:00",
+    "sentiment_score": 1,
+    "regime": "跨市场分化轮动",
+    "headline": "美股科技动量领先，亚太转守红利防御",
+    "summary": "美股科技动量领先，A股与港股小盘科技回撤，红利与货币资产相对抗跌；黄金在三地市场同步转弱、美债走弱，整体呈跨市场结构分化，宜控制波动、重视节奏。",
     "key_metrics": [
       {
         "label": "正动量广度",
-        "value": "5 / 6"
+        "value": "6 / 6"
       },
       {
         "label": "20日领涨",
-        "value": "纳指ETF +7.80%"
+        "value": "中证500ETF +7.69%"
       },
       {
         "label": "20日最弱",
-        "value": "黄金ETF -0.22%"
+        "value": "红利ETF +0.58%"
       },
       {
         "label": "当前参考信号",
-        "value": "纳指ETF 50% + 中证500ETF 50%"
+        "value": "中证500ETF 50% + 创业板ETF 50%"
       }
     ],
     "market_sections": [
       {
         "market": "A股市场 (CN)",
-        "status": "分化震荡",
+        "status": "小盘回撤",
         "points": [
-          "纳指ETF单日+4.84%、20日+7.8%，为中概跨境补涨；中证500仅+0.08%",
-          "创业板-2.33%、沪深300-0.92%且跌破20日线，成长走弱，仅红利ETF波动率9.39%维持趋势偏强",
-          "黄金ETF-1.97%、国债ETF-0.85%同样跌破20日线，防御资产同步失效"
+          "中证500跌1.01%、创业板跌1.18%，20日仍分别+7.69%、+5.60%",
+          "红利ETF+0.55%、国债ETF守MA20，防御占优；沪深300仅+0.01%，震荡"
         ]
       },
       {
         "market": "港股市场 (HK)",
         "status": "防御占优",
         "points": [
-          "GX恒生高股息+1.53%，20日+1.88%，波动率仅10.95%，为港股最强",
-          "南方恒生科技-1.75%但仍站上20日线（20日+2.89%），高波动31.25%属正常回踩",
-          "价值黄金-1.51%与全球金价同向走弱，盈富基金+0.27%中性"
+          "GX恒生高股息+1.53%领涨，恒生科技-1.75%回调但仍在MA20上方",
+          "价值黄金5日-3.09%明显走弱，港元货币近乎零波动，呈纯避险"
         ]
       },
       {
         "market": "美股市场 (US)",
-        "status": "动量强势",
+        "status": "动量偏多",
         "points": [
-          "QQQ 5日+7.5%、20日+11.62%，SPY 5日+5.22%，均站上20日线，为全球最强动量源",
-          "小盘IWM未上20日线、SCHD红利持平，涨势集中于大盘科技而非全面普涨",
-          "GLD-0.81%、TLT-2.47%（5日）均破20日线，黄金与长债同步承压（数据截至12-21，滞后一日）"
+          "QQQ 5日+7.50%、20日+11.62%，SPY 1日+0.56%，均在MA20上方",
+          "TLT 5日-2.47%、GLD 5日-1.21%，债金双弱；IWM跌破MA20"
         ]
       }
     ],
     "risk_alerts": [
-      "【波动集中】纳指ETF 20日年化波动31.56%、中证500为38.66%，组合100%由高波动权益构成，需预留回撤空间",
-      "【贵金属回撤】A股黄金ETF-1.97%、价值黄金-1.51%、GLD-0.81%，三类黄金资产同步破20日线，短期趋势转弱",
-      "【债市走弱】国债ETF-0.85%、TLT 5日-2.47%，利率敏感资产集体下行，避险工具短期不具备对冲效果",
-      "【追高风险】纳指ETF单日+4.84%属跨境补涨，溢价与隔夜跳空风险偏高，不宜追单日大涨"
+      "【波动预警】创业板20日波动率51.31%，组合中占50%且跌破MA20，回撤风险高",
+      "【追高风险】QQQ 5日+7.50%，短期涨幅集中，高位追入易遇回调",
+      "【对冲失效】黄金在A股、港股、美股三个市场同步转弱，美债TLT走低，短期避险资产不提供保护",
+      "【时点差异】三地快照日期不同（12/18、12/21、12/22），跨市场强弱对比需留时滞，勿直接比较"
     ],
     "action_notes": [
-      "动量排行只做“趋势跟随”练习：所有入选标的均以收盘是否站上20日线作为唯一持有标准，跌破即减，不做主观预判",
-      "单一标的50%权重已达上限，学习者实盘应用时建议单标的≤25%、单市场≤40%，把仓位上限做成纪律而非观点",
-      "把波动率当作仓位换算因子：波动率>30%的纳指ETF、中证500、恒生科技按计划仓位打七折，波动率<11%的红利类可足额",
-      "黄金与国债同时跌破20日线时，暂缓把它们当避险仓买入，改为观察现金类（港元货币+0.02%）再决定是否补足防御位"
+      "建仓纪律：对跌破MA20的高波动标的（创业板、恒生科技）分批买入，避免一次性满仓",
+      "风险预算：以20日波动率倒推仓位上限，51%波动率资产不宜占组合一半",
+      "复盘习惯：每日看是否守住MA20和动量排名变化，不因单日涨跌改计划，也不据此预判次日方向"
     ]
   }
 }
